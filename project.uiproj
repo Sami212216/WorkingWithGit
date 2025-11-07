@@ -1,0 +1,6 @@
+{
+  "Name": "Github",
+  "ProjectType": "Process",
+  "Description": "Processus vierge",
+  "MainFile": "Main.xaml"
+}
